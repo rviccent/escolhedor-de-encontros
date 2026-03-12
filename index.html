@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolhedor de Encontros</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💕 Escolhedor de Encontros de Ryan e Luiza Melhor casal do mundo</h1>
+    <p>Escolham o estilo de rolê e descubram uma ideia perfeita para vocês.</p>
+
+    <div class="form">
+
+        <label>Orçamento:</label>
+        <select id="budget">
+            <option value="baixo">Baixo</option>
+            <option value="medio">Médio</option>
+            <option value="alto">Alto</option>
+        </select>
+
+        <label>Lugar:</label>
+        <select id="place">
+            <option value="casa">Em casa</option>
+            <option value="fora">Sair</option>
+        </select>
+
+        <label>Clima de Encontro:</label>
+        <select id="vibe">
+            <option value="romantico">Romântico</option>
+            <option value="divertido">Divertido</option>
+            <option value="tranquilo">Tranquilo</option>
+        </select>
+
+        <button onclick="chooseDate()">
+            Escolher encontro
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+    
+</body>
+</html>
